@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BioPredict - Predição de Risco de Diabetes</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="container">
+        <header class="header">
+            <h1>BioPredict</h1>
+            <p>Insira seus dados abaixo para uma análise preliminar de risco de diabetes.</p>
+        </header>
+
+        <section class="card">
+            <form id="diabetesForm">
+                <div class="input-group">
+                    <label for="age">Idade</label>
+                    <input type="number" id="age" placeholder="Ex: 45" required min="1" max="120">
+                </div>
+
+                <div class="input-group">
+                    <label for="bmi">IMC (Índice de Massa Corporal)</label>
+                    <input type="number" id="bmi" step="0.1" placeholder="Ex: 24.5" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="glucose">Nível de Glicose (mg/dL)</label>
+                    <input type="number" id="glucose" placeholder="Ex: 95" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="bloodPressure">Pressão Arterial Diastólica (mmHg)</label>
+                    <input type="number" id="bloodPressure" placeholder="Ex: 80" required>
+                </div>
+
+                <button type="submit" id="btnCalculate">Analisar Risco</button>
+            </form>
+
+            <div id="resultContainer" class="result-container hidden">
+                <hr>
+                <h3>Resultado da Análise:</h3>
+                <div id="resultContent">
+                    </div>
+                <p class="disclaimer">
+                    <strong>Aviso:</strong> Este site é apenas para fins informativos e não substitui um diagnóstico médico profissional.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
